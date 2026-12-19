@@ -1,0 +1,27 @@
+{
+  "name": "game-design-skills-marketplace",
+  "owner": {
+    "name": "Stan Estane",
+    "email": "stan@stane-island.net"
+  },
+  "metadata": {
+    "description": "Marketplace for the Game Design Skills Bundle - a curated collection of reusable game design skills for OpenClaw / ClawHub-style agent workflows",
+    "version": "1.0.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "game-design-skills-bundle",
+      "source": ".",
+      "description": "A curated bundle of reusable game design skills for OpenClaw / ClawHub-style agent workflows. Includes emotional direction, design decision workflows, player motivation audits, prototyping under uncertainty, creative unblockers, FTUE analysis, pitch deck review, and more.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Stan Estane"
+      },
+      "homepage": "https://github.com/stanestane/game-design-skills-bundle",
+      "skills": {
+        "game-design-*": "game-design-*"
+      }
+    }
+  ]
+}
