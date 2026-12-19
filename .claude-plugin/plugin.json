@@ -1,0 +1,39 @@
+{
+  "name": "game-design-skills-bundle",
+  "version": "1.0.0",
+  "description": "A curated bundle of reusable game design skills for OpenClaw / ClawHub-style agent workflows. Includes emotional direction, design decision workflows, player motivation audits, prototyping under uncertainty, creative unblockers, FTUE analysis, pitch deck review, and more.",
+  "author": {
+    "name": "Stan Estane",
+    "url": "https://www.stane-island.net/"
+  },
+  "homepage": "https://github.com/stanestane/game-design-skills-bundle",
+  "repository": "https://github.com/stanestane/game-design-skills-bundle",
+  "license": "PolyForm Noncommercial License 1.0.0",
+  "keywords": [
+    "game-design",
+    "skills",
+    "openclaw",
+    "claw-hub",
+    "emotional-canvas",
+    "design-audit",
+    "prototyping",
+    "pitch-deck",
+    "ftue",
+    "player-motivation"
+  ],
+  "skills": "game-design-*",
+  "userConfig": {
+    "type": "object",
+    "properties": {
+      "skillScope": {
+        "type": "string",
+        "enum": ["all", "audit-only", "workflow-only", "beginner-only"],
+        "default": "all",
+        "description": "Which subset of skills to load"
+      }
+    }
+  },
+  "channels": {
+    "stable": "1.0.0"
+  }
+}
