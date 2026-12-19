@@ -21,19 +21,16 @@
     "ftue",
     "player-motivation"
   ],
-  "skills": "game-design-*",
+  "skills": [
+    "./"
+  ],
   "userConfig": {
-    "type": "object",
-    "properties": {
-      "skillScope": {
-        "type": "string",
-        "enum": ["all", "audit-only", "workflow-only", "beginner-only"],
-        "default": "all",
-        "description": "Which subset of skills to load"
-      }
+    "skillScope": {
+      "type": "string",
+      "title": "Skill Scope",
+      "description": "Which subset of skills to load",
+      "options": ["all", "audit-only", "workflow-only", "beginner-only"],
+      "default": "all"
     }
-  },
-  "channels": {
-    "stable": "1.0.0"
   }
 }
