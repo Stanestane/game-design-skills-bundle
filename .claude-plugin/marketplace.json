@@ -1,11 +1,11 @@
 {
-  "name": "game-design-skills-marketplace",
+  "name": "game-design-skills-bundle",
   "owner": {
     "name": "Stan Estane",
     "email": "stan@stane-island.net"
   },
   "metadata": {
-    "description": "Marketplace for the Game Design Skills Bundle - a curated collection of reusable game design skills for OpenClaw / ClawHub-style agent workflows",
+    "description": "Game Design Skills Bundle - a curated collection of reusable game design skills for OpenClaw / ClawHub-style agent workflows",
     "version": "1.0.0",
     "pluginRoot": "."
   },
