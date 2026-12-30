@@ -106,6 +106,11 @@ Audit what happens after failure: what players lose, what they learn, how fast t
 ### open-rpg-system-designer
 Design original tabletop or digital RPG systems, character classes, and focused subsystems. It can work from an original brief or selectively adapt documented SRD 5.1 or 5.2.1 mechanical patterns, while keeping provenance, attribution, and excluded D&D identity material separate. Best for core rules engines, combat, magic, progression, class design, and design-ready system documentation.
 
+## World and setting design
+
+### game-design-game-urbanism
+Design, audit, or repair a fictional city, town, or settlement using the eleven questions of game urbanism. Checks whether the answers support each other, what the player can actually encounter, and what should be playable, visible, or only implied. Best for RPG hubs, open-world cities, and text or ink cities.
+
 ## Fantasy / audience / structure extractors
 
 ### game-design-fantasy-extractor

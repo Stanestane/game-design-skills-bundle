@@ -52,6 +52,10 @@ not the theory underneath.
 - **Oblique Strategies** — Brian Eno and Peter Schmidt (1975), as a method
   influence on `game-design-creative-unblocker`.
 
+- **Eleven questions of game urbanism** — Konstantinos Dimopoulos, *Interactive
+  Cities in Text using ink* (D6 Learning, game-cities.com). Used in
+  `game-design-game-urbanism`.
+
 ## Process and management
 
 - **GROW model** — Graham Alexander, Alan Fine and Sir John Whitmore. Used in
